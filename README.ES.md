@@ -103,6 +103,7 @@ sleepPeriod: ["8-13", "20-23"]          # Período de hibernación, vacío por d
 ignoreBroadCast: True                   # Opción para ignorar transmisiones.
 userDataDir: "C:\\Users\\xxxxx\\AppData\\Local\\Google\\Chrome\\User Data"  # Ruta de los archivos de cookies de Chrome. 
 chromePath: "X:\\xxxxx\\xx\\Chrome.exe" # Ubicación de Chrome.exe.
+chromeDriverPath: "X:\\xxxxx\\xx\\chromedriver.exe" # Ubicación chromedriver.exe.
 countDrops: True                        # Opción para controlar el número de caídas.
 autoSleep: True                         # Activar o desactivar el modo de sueño automático: dormir cuando no haya partidas en vivo, despertar cuando comiencen las partidas (True por defecto).
 debug: False                            # Modo de depuración, por defecto es False.

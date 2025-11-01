@@ -148,7 +148,10 @@ def createWebdriver():
                 chromeDriverManager = ChromeDriverManager(cache_manager=DriverCacheManager(customPath))
                 driverPath = chromeDriverManager.install()
         elif config.platForm == "windows":
-            driverPath = chromeDriverManager.install()
+            if config.chromeDriverPath != "":
+                driverPath = config.chromeDriverPath
+            else:
+                driverPath = chromeDriverManager.install()
         else:
             log.error(_("不支持的操作系统"))
 

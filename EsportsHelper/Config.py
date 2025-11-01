@@ -84,6 +84,7 @@ class Config:
             self.sleepPeriod = configFile.get("sleepPeriod", [""])
             self.countDrops = configFile.get("countDrops", True)
             self.chromePath = configFile.get("chromePath", "")
+            self.chromeDriverPath = configFile.get("chromeDriverPath", "")
             self.userDataDir = configFile.get("userDataDir", "")
             self.ignoreBroadCast = configFile.get("ignoreBroadCast", True)
             self.language = configFile.get("language", "zh_CN")
