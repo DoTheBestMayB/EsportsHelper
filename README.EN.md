@@ -102,7 +102,11 @@ sleepPeriod: ["8-13", "20-23"]          # Hibernation period, empty by default, 
 ignoreBroadCast: True                   # Option to ignore broadcasts.
 userDataDir: "C:\\Users\\xxxxx\\AppData\\Local\\Google\\Chrome\\User Data"  # Path to Chrome cookie files. 
 chromePath: "X:\\xxxxx\\xx\\Chrome.exe" # Chrome.exe location.
-chromeDriverPath: "X:\\xxxxx\\xx\\chromedriver.exe" # chromedriver.exe location.
+# Specify the path to a dedicated chromedriver.exe for EsportsHelper.
+# Note: undetected_chromedriver patches the driver binary to bypass detection.
+# To avoid 'PermissionError' or conflicts with other tasks using the same driver,
+# please use a separate copy of chromedriver.exe exclusively for this program.
+chromeDriverPath: "X:\\xxxxx\\xx\\chromedriver.exe"
 countDrops: True                        # Option to monitor Drops number.
 autoSleep: True                         # Toggle for auto-sleep mode: sleeping while no matches live, waking up when match go live (True by default)
 debug: False                            # Debug mode, default is False.
